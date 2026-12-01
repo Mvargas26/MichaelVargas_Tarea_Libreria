@@ -1,0 +1,6 @@
+@MichaelVargas_Tarea_Libreria_HostAddress = http://localhost:5083
+
+GET {{MichaelVargas_Tarea_Libreria_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

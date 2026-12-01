@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Datos/Datos.csproj" />
+  <Project Path="Entidades/Entidades.csproj" />
+  <Project Path="MichaelVargas_Tarea_Libreria/MichaelVargas_Tarea_Libreria.csproj" />
+  <Project Path="Negocios/Negocios.csproj" />
+</Solution>
