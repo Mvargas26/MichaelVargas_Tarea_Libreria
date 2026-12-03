@@ -4,7 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Negocios.CategoriaNegocios
+namespace Negocios.CategoriasNegocios
 {
     public interface ICategoriaNegocios
     {
